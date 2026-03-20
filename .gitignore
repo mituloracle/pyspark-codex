@@ -1,0 +1,15 @@
+\\wsl.localhost\Ubuntu\home\mitul_garg\oraclecodeassist\.venv
+.venv
+__pycache__
+input\smart_meter.db
+\\wsl.localhost\Ubuntu\home\mitul_garg\oraclecodeassist\input\smart_meter.db
+input\smart_meter.db
+\\wsl.localhost\Ubuntu\home\mitul_garg\oraclecodeassist\input\smart_meter.db
+\\wsl.localhost\Ubuntu\home\mitul_garg\oraclecodeassist\input
+\\wsl.localhost\Ubuntu\home\mitul_garg\oraclecodeassist\output
+output\imputed_meter_readings_csv
+output
+\\wsl.localhost\Ubuntu\home\mitul_garg\oraclecodeassist\input
+\\wsl.localhost\Ubuntu\home\mitul_garg\oraclecodeassist\output
+input/
+output/
